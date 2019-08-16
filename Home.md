@@ -28,3 +28,5 @@ Welcome to the Personal wiki!
 1. Process and organize all notes and material
 2. Write a script, which is roughly going to be the wiki
 3. Illustrate the script “Cartoon Guide to unleashing your Creative Genius”
+
+## [Reading List]
