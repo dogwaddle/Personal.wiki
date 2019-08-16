@@ -6,4 +6,5 @@
 1. Neil Gaiman's Sandman: What Dreams Cost by Nerdwriter1
 
 # [Beautiful Ideas](link)
-1. Eternal Reoccurence 
+1. Eternal Reoccurence
+2. [We are our own greatest challenger](https://www.wikiwand.com/en/Fearless_(2006_film))
