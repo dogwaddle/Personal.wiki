@@ -3,5 +3,5 @@
 
 ## Core Principles
 
-## Stories Told# 
+## Stories Told
 
