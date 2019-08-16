@@ -1,3 +1,6 @@
 # Entrepreneurship
 1. Youtube - Business Crash Course
 2. My Creative(Side) Business: Turning your Side Projects into a Full-Time Creative Business by Monika Kanokova
+
+# Books I'm Curious About
+1. 21 Lessons for the 21st Century(2018), Homo Deus: A Brief History of Tomorrow(2017), Sapiens: A Brief History of Manking(2015) all by Yuval Noah Harari
