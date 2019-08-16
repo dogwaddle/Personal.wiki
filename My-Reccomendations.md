@@ -1,0 +1,6 @@
+# Books
+1. **Education of a Wandering Man** - A fascinating read on the power of books
+2. **Adapt: Why Success Starts with Failure** - Failure is your friend, but it becomes really powerful when you fail in the right way.
+
+# YouTube Videos
+1. 
