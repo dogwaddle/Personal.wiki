@@ -29,4 +29,4 @@ Welcome to the Personal wiki!
 2. Write a script, which is roughly going to be the wiki
 3. Illustrate the script “Cartoon Guide to unleashing your Creative Genius”
 
-## [Reading List]
+## [Reading List](https://github.com/dogwaddle/Personal/wiki/Reading-List)
