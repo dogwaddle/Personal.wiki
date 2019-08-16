@@ -5,3 +5,4 @@
 # Books I'm Curious About
 1. 21 Lessons for the 21st Century(2018), Homo Deus: A Brief History of Tomorrow(2017), Sapiens: A Brief History of Manking(2015) all by Yuval Noah Harari
 2. The Current Affairs Rules for Life by Nathan Robinson
+3. Mastermind: How to Think Like Sherlock Holmes by Maria Konnikova
