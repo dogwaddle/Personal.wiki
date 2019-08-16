@@ -1,5 +1,4 @@
-Template
--------------------------------------------------------------------
+# Template
 
 ## Working On - June 2016
 📚 book
@@ -16,6 +15,8 @@ Template
 💻 lecture series
 
 🎧 podcasts
+
+
 
 📷 Organize Digital Photographs
 
