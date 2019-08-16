@@ -4,3 +4,6 @@
 
 # YouTube Videos
 1. Neil Gaiman's Sandman: What Dreams Cost by Nerdwriter1
+
+# [Beautiful Ideas](link)
+1. Eternal Reoccurence 
