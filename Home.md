@@ -30,3 +30,5 @@ Welcome to the Personal wiki!
 3. Illustrate the script “Cartoon Guide to unleashing your Creative Genius”
 
 ## [Reading List](https://github.com/dogwaddle/Personal/wiki/Reading-List)
+
+## [Areas of Interest/Research]()
