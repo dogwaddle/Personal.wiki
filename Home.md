@@ -31,4 +31,4 @@ Welcome to the Personal wiki!
 
 ## [Reading List](https://github.com/dogwaddle/Personal/wiki/Reading-List)
 
-## [Areas of Interest/Research]()
+## [Areas of Interest/Research](https://github.com/dogwaddle/CreativeGeniusGuide/wiki/Areas-of-Interest)
