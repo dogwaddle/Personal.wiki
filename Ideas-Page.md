@@ -1,7 +1,8 @@
 ### Page Split into Ideas, Problems, and Questions/Explorations 
 
 # Ideas
-**How do I best categorize or structure this section of it?** Perhaps through
+**How do I best categorize or structure this section of it?** Perhaps by field of study?
+* [Beautiful Ideas](https://github.com/dogwaddle/Personal/wiki/Beautiful-Ideas)
 
 ***
 # Problems
@@ -10,7 +11,7 @@
 ### Mental Health
 ### Self Improvement
 ## Productivity
-### [Tracking]()
+### [Tracking](https://github.com/dogwaddle/Personal/wiki/Productivity-Tracking)
 ## Learning
 ## Productive Creativity
 ## Solution
