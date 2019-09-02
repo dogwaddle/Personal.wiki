@@ -1,0 +1,2 @@
+
+1. Is there a device that tracks clicks over time? I don't want just total number of clicks but I want to be able to plot it over time. What I want this for is to track how many times I yawn during the day and at what time of day I do. It would also be nice to be able to track the intensity of yawn too, but that might just be too hard. 
