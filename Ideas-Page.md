@@ -1,1 +1,18 @@
-# fill out
+### Page Split into Ideas, Problems, and Questions/Explorations 
+
+# Ideas
+**How do I best categorize or structure this section of it?** Perhaps through
+
+# Problems
+## Foundation
+### Health
+### Mental Health
+### Self Improvement
+
+## Productivity
+
+## Learning
+
+## Productive Creativity
+
+## Solution
