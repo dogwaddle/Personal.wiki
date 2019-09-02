@@ -6,7 +6,7 @@
 ***
 # Problems
 ## Foundation
-### Health
+### [Health](https://github.com/dogwaddle/Personal/wiki/Health-Questions)
 ### Mental Health
 ### Self Improvement
 ## Productivity
