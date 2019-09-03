@@ -2,6 +2,8 @@
 
 ### Research by Topic(Philosophy, Psychology, ect)
 
-### Art/Media I'm Interested 
-
+## Art/Media I'm Interested 
+### Comics
+### Cartoons
+### Music
 ### Themes I'd like to Explore
