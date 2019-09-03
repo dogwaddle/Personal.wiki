@@ -1,6 +1,7 @@
 Welcome to the Personal wiki!
 
 # Happening Now
+### [Exploration Overview](https://github.com/dogwaddle/Personal/wiki/Explorations-Overview)
 
 # Projects 
 ## Comic Guides
