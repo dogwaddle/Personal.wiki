@@ -1,0 +1,7 @@
+# Overview of my Various Curiosities
+
+### Research by Topic(Philosophy, Psychology, ect)
+
+### Art/Media I'm Interested 
+
+### Themes I'd like to Explore
