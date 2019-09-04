@@ -5,7 +5,7 @@
 ## Art/Media I'm Interested 
 ### Comics
 ### Cartoons
-### Music
+### [Music](https://github.com/dogwaddle/Personal/wiki/Music)
 ### Themes I'd like to Explore
 
 ## Technologies
