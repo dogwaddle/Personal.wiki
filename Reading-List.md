@@ -7,6 +7,12 @@
 2. The Current Affairs Rules for Life by Nathan Robinson
 3. Mastermind: How to Think Like Sherlock Holmes by Maria Konnikova
 
+# Fiction Completed
+* Mistborn: The Final Empire 
+
+# Fiction Interested In
+* [the great books list](thegreatestbooks.org)
+
 
 ### Related Links
 [List of FiveBooks Categories I find interesting](https://github.com/dogwaddle/CreativeGeniusGuide/wiki/Topics-I-found-interesting-from-FiveBooks) / [Basic Art Series - Taschen](https://www.taschen.com/pages/en/search/basic-art-series)
